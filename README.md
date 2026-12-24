@@ -1,0 +1,69 @@
+# Laser Engraving DPI, Line Interval & Material Prep Cheat-Sheet
+
+A practical, zero-fluff reference and tiny CLI calculator for **diode, CO₂, and MOPA fiber laser** photo engraving and **16-bit 3D relief** depth maps (LightBurn, xTool Creative Space, LaserGRBL, Glowforge).
+
+> Want a visual browser preview across 6 materials (basswood, black slate, anodized aluminum, glass/acrylic, leather, white tile) plus an interactive spot-size calculator and 16-bit 3D relief generator? Try **[PhotoToLaser](https://www.phototolaser.com)** (all 2D dithering runs locally in your browser—no photo uploads, 2 free exports daily without sign-up) or jump straight to the **[Laser Engraving DPI Calculator](https://www.phototolaser.com/tools/laser-engraving-dpi-calculator)**.
+
+---
+
+## 1. Spot Size → Optimal DPI & LightBurn Line Interval Formula
+
+Most muddy or over-burned laser portraits come from pushing 400–600 DPI on a laser whose real burn spot is 0.08–0.12 mm. Overlapping burn dots destroy midtones and eye catchlights.
+
+- **Max non-overlapping DPI**: `DPI = 25.4 / spot_mm`
+- **LightBurn Line Interval (mm)**: `interval_mm = 25.4 / DPI`
+- **Recommended scrap-test range**: `80% – 100%` of the non-overlapping DPI (start lower on soft wood to prevent charring)
+
+| Laser Type | Typical Effective Spot | Starting DPI | LightBurn Line Interval | Notes |
+|---|---|---|---|---|
+| **5W–20W Diode** | `0.08 – 0.10 mm` | `254 – 318 DPI` | `0.080 – 0.100 mm` | Enable **Pass-Through** if pre-dithered |
+| **CO₂ (40W–100W)** | `0.10 – 0.12 mm` | `212 – 254 DPI` | `0.100 – 0.120 mm` | Slightly wider kerf on basswood/plywood |
+| **MOPA / Fiber (20W–100W)** | `0.03 – 0.05 mm` | `508 – 635 DPI` | `0.040 – 0.050 mm` | Ideal for slate, brass coins, anodized aluminum |
+
+---
+
+## 2. Six-Material Starting Presets (2D Photo Engraving)
+
+| Material | Invert Image? | Starting Dither | Starting DPI | What to Check on a 25 mm Eye-Crop Test |
+|---|---|---|---|---|
+| **Basswood / Birch** | **Off** (laser burns dark) | Jarvis | `254 DPI` | Separate dark hairs, crisp eye catchlight |
+| **Black Slate** | **On** (laser marks pale) | Stucki | `318 DPI` | Bright highlights without blown-out cheeks |
+| **Dark Anodized Aluminum** | **On** (ablation marks bright) | Atkinson | `381 DPI` | Clean edge contrast without over-melting coating |
+| **Glass / Acrylic** | **On** (frosted pale mark) | Atkinson | `254 DPI` | Even frosting without micro-chipping |
+| **Laser-Safe Leather** | **Off** (warm dark burn) | Atkinson | `254 DPI` | Visible grain in shadows, no deep charring |
+| **White Tile (Norton Method)** | **Off** (dark TiO₂ mark) | Jarvis | `318 DPI` | Even black dots, clean highlight separation |
+
+---
+
+## 3. LightBurn Pass-Through Checklist
+
+1. Lock your **final physical width & height in mm** before dithering.
+2. Pre-dither at your target DPI (`Jarvis` / `Stucki` / `Atkinson`) and export as PNG or 1-bit BMP.
+3. In LightBurn's Cut Settings Editor, turn **ON `Pass-Through`** so LightBurn fires your exact 1-bit dots instead of re-dithering and creating moiré banding.
+4. Before committing to a full blank, burn a **25 × 25 mm crop around one eye + cheek highlight** on scrap.
+
+---
+
+## 4. 8-Bit vs. 16-Bit Depth Maps for LightBurn 3D Slice
+
+An **8-bit grayscale PNG** only stores **256 height steps** (0–255). Stretching 256 steps across 60–120 slices in LightBurn 3D Slice produces concentric "topographic rings" on smooth cheeks and curves.
+
+A true **16-bit grayscale PNG** stores up to **65,536 height levels**, eliminating quantization stair-stepping on brass coins, black slate, and hardwood reliefs. You can generate and preview 16-bit depth maps locally in your browser with the **[PhotoToLaser 3D Relief Tool](https://www.phototolaser.com/tools/lightburn-3d-depth-map)**.
+
+---
+
+## 5. Zero-Dependency CLI Calculator
+
+Requires Node.js 18+:
+
+```bash
+node dpi-calculator.mjs --spot 0.08 --width 150 --height 112.5
+```
+
+Outputs suggested DPI, 80%–100% scrap test range, LightBurn line interval (mm), and exact output pixel dimensions.
+
+---
+
+## License
+
+MIT — use freely in your shop or workshop notes.
