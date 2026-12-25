@@ -54,9 +54,12 @@ A true **16-bit grayscale PNG** stores up to **65,536 height levels**, eliminati
 
 ## 5. Material-Specific Workshop Checklists (with Real Before/After Previews)
 
+- **[Unboxed a New Laser? First-Day Photo Engraving Checklist (xTool / Creality Falcon / Sculpfun + LightBurn)](guides/christmas-new-laser-first-photo-checklist.md)** — Spot-size DPI table, **1:1 / 2× raw 1-bit dot Loupe** check, dark-substrate auto-invert, and LightBurn Pass-Through setup so your very first wood or slate photo never burns muddy.
 - **[Norton White Tile Method (NWT) Cat Portrait Checklist](guides/norton-white-tile-cat-checklist.md)** — TiO₂ spray prep, Jarvis dithering + gamma boost, 318 DPI diode baseline, zero washed-out whiskers.
 - **[Fiber Laser 3D Relief Brass Coin Checklist](guides/fiber-3d-relief-coin-checklist.md)** — True 16-bit depth maps (65,535 levels) for LightBurn 3D Slice, 128–256 pass strategy, clean-up pass settings.
 - **[Black Anodized Aluminum & Black Slate Invert Checklist](guides/anodized-aluminum-invert-checklist.md)** — 5-step invert order so dark coated blanks don't print as photo negatives.
+
+![Live 1:1 and 2x Raw 1-Bit Dot Loupe — Basswood vs Black Slate](assets/loupe-basswood-vs-slate-1600x900.png)
 
 ![Norton White Tile Cat Before/After](assets/cat-white-tile-ba.png)
 
