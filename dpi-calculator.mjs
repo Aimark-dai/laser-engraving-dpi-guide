@@ -26,4 +26,4 @@ console.log(`Spot diameter : ${spotMm.toFixed(2)} mm`);
 console.log(`Suggested DPI : ${maxDpi} DPI (test range: ${safeMinDpi}-${maxDpi} DPI)`);
 console.log(`Line interval : ${intervalMm} mm (LightBurn)`);
 console.log(`Output pixels : ${pxW} x ${pxH} px (${widthMm} x ${heightMm} mm)`);
-console.log(`Visual studio : https://www.phototolaser.com/tools/laser-engraving-dpi-calculator`);
+console.log(`Visual studio : https://www.phototolaser.com/tools/laser-engraving-dpi-calculator?utm_source=github&utm_medium=readme`);

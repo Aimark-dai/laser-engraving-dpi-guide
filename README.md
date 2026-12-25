@@ -2,7 +2,7 @@
 
 A practical, zero-fluff reference and tiny CLI calculator for **diode, CO₂, and MOPA fiber laser** photo engraving and **16-bit 3D relief** depth maps (LightBurn, xTool Creative Space, LaserGRBL, Glowforge).
 
-> Want a visual browser preview across 6 materials (basswood, black slate, anodized aluminum, glass/acrylic, leather, white tile) plus an interactive spot-size calculator and 16-bit 3D relief generator? Try **[PhotoToLaser](https://www.phototolaser.com)** (all 2D dithering runs locally in your browser—no photo uploads, 2 free exports daily without sign-up) or jump straight to the **[Laser Engraving DPI Calculator](https://www.phototolaser.com/tools/laser-engraving-dpi-calculator)**.
+> Want a visual browser preview across 6 materials (basswood, black slate, anodized aluminum, glass/acrylic, leather, white tile) plus an interactive spot-size calculator and 16-bit 3D relief generator? Try **[PhotoToLaser](https://www.phototolaser.com/?utm_source=github&utm_medium=readme)** (all 2D dithering runs locally in your browser—no photo uploads, 2 free exports daily without sign-up) or jump straight to the **[Laser Engraving DPI Calculator](https://www.phototolaser.com/tools/laser-engraving-dpi-calculator?utm_source=github&utm_medium=readme)**.
 
 ---
 
@@ -48,11 +48,23 @@ Most muddy or over-burned laser portraits come from pushing 400–600 DPI on a l
 
 An **8-bit grayscale PNG** only stores **256 height steps** (0–255). Stretching 256 steps across 60–120 slices in LightBurn 3D Slice produces concentric "topographic rings" on smooth cheeks and curves.
 
-A true **16-bit grayscale PNG** stores up to **65,536 height levels**, eliminating quantization stair-stepping on brass coins, black slate, and hardwood reliefs. You can generate and preview 16-bit depth maps locally in your browser with the **[PhotoToLaser 3D Relief Tool](https://www.phototolaser.com/tools/lightburn-3d-depth-map)**.
+A true **16-bit grayscale PNG** stores up to **65,536 height levels**, eliminating quantization stair-stepping on brass coins, black slate, and hardwood reliefs. You can generate and preview 16-bit depth maps locally in your browser with the **[PhotoToLaser 3D Relief Tool](https://www.phototolaser.com/tools/lightburn-3d-depth-map?utm_source=github&utm_medium=readme)**.
 
 ---
 
-## 5. Zero-Dependency CLI Calculator
+## 5. Material-Specific Workshop Checklists (with Real Before/After Previews)
+
+- **[Norton White Tile Method (NWT) Cat Portrait Checklist](guides/norton-white-tile-cat-checklist.md)** — TiO₂ spray prep, Jarvis dithering + gamma boost, 318 DPI diode baseline, zero washed-out whiskers.
+- **[Fiber Laser 3D Relief Brass Coin Checklist](guides/fiber-3d-relief-coin-checklist.md)** — True 16-bit depth maps (65,535 levels) for LightBurn 3D Slice, 128–256 pass strategy, clean-up pass settings.
+- **[Black Anodized Aluminum & Black Slate Invert Checklist](guides/anodized-aluminum-invert-checklist.md)** — 5-step invert order so dark coated blanks don't print as photo negatives.
+
+![Norton White Tile Cat Before/After](assets/cat-white-tile-ba.png)
+
+![Fiber Laser Brass Coin 16-Bit Depth Map](assets/lion-3d-coin-ba.png)
+
+---
+
+## 6. Zero-Dependency CLI Calculator
 
 Requires Node.js 18+:
 

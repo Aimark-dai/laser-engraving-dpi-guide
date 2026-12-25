@@ -3,9 +3,9 @@
 A quick workshop reference for **dark coated materials** where the laser creates a **light/frosted mark** instead of a dark burn (black anodized aluminum, powder-coated tumblers, black slate, painted tiles, and acrylic).
 
 > Interactive browser preview with auto-invert, millimeter sizing, and 1-bit BMP/PNG export (100% local, zero photo uploads):
-> - **[Anodized Aluminum Photo Prep](https://www.phototolaser.com/tools/anodized-aluminum)**
-> - **[Black Slate Photo Prep](https://www.phototolaser.com/tools/black-slate)**
-> - **[Pet Portrait Laser Prep](https://www.phototolaser.com/tools/pet-portrait-laser-engraving)**
+> - **[Anodized Aluminum Photo Prep](https://www.phototolaser.com/tools/anodized-aluminum?utm_source=github&utm_medium=readme)**
+> - **[Black Slate Photo Prep](https://www.phototolaser.com/tools/black-slate?utm_source=github&utm_medium=readme)**
+> - **[Pet Portrait Laser Prep](https://www.phototolaser.com/tools/pet-portrait-laser-engraving?utm_source=github&utm_medium=readme)**
 
 ---
 
@@ -36,7 +36,7 @@ Never commit a 30-minute pass on a fresh blank before testing:
 ---
 
 ### Related Guides on PhotoToLaser
-- [Why Laser-Engraved Photos Turn Dark on Basswood](https://www.phototolaser.com/blog/why-laser-engraved-photos-turn-dark-basswood)
-- [Black Slate Photo Engraving Invert Guide](https://www.phototolaser.com/blog/black-slate-photo-engraving-invert-guide)
-- [LightBurn Pass-Through vs. Jarvis Dithering](https://www.phototolaser.com/blog/lightburn-pass-through-vs-jarvis-dithering)
-- [8-Bit vs. 16-Bit Depth Maps in LightBurn 3D Slice](https://www.phototolaser.com/blog/8-bit-vs-16-bit-depth-maps-lightburn-3d-slice)
+- [Why Laser-Engraved Photos Turn Dark on Basswood](https://www.phototolaser.com/blog/why-laser-engraved-photos-turn-dark-basswood?utm_source=github&utm_medium=readme)
+- [Black Slate Photo Engraving Invert Guide](https://www.phototolaser.com/blog/black-slate-photo-engraving-invert-guide?utm_source=github&utm_medium=readme)
+- [LightBurn Pass-Through vs. Jarvis Dithering](https://www.phototolaser.com/blog/lightburn-pass-through-vs-jarvis-dithering?utm_source=github&utm_medium=readme)
+- [8-Bit vs. 16-Bit Depth Maps in LightBurn 3D Slice](https://www.phototolaser.com/blog/8-bit-vs-16-bit-depth-maps-lightburn-3d-slice?utm_source=github&utm_medium=readme)
