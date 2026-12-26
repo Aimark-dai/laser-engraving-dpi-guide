@@ -6,6 +6,20 @@ A practical, zero-fluff reference and tiny CLI calculator for **diode, CO₂, an
 
 ---
 
+
+## 0. Free Download: 17-Subject True 16-Bit 3D Depth Map & 1-Bit Jarvis Mega-Pack (v2.0)
+
+Download our watermark-free **[17-Subject Laser Test Mega-Pack (27 MB ZIP)](https://github.com/Aimark-dai/laser-engraving-dpi-guide/releases/tag/v2.0-17-free-laser-packs)** — includes **Eagle, Dragon, Rose, Samurai Kabuto, Sugar Skull, Viking Compass, Koi Yin-Yang, Grizzly Bear, Great Horned Owl, Celtic Tree, Lion Coin, Forest Wolf, Maine Coon Cat, Golden Retriever, Vintage Motorcycle, Mountain Cabin, and Wedding Portrait**.
+
+Every subject includes:
+- **True 16-bit grayscale heightmap (`I;16`, 54,000–65,000+ levels)** for LightBurn 3D Slice / xTool F1 Ultra / Fiber / CO₂
+- **Pure 1-bit Jarvis dithered PNG (318 DPI embedded)** — Normal (Wood / White Tile / Leather) + Inverted (Black Slate / Anodized Aluminum / Glass)
+- Full subject index & starting settings: **[guides/free-17-laser-test-packs.md](guides/free-17-laser-test-packs.md)**
+
+![PhotoToLaser 17 Free 16-Bit 3D Depth Maps and 1-Bit Laser Packs](assets/17-pack-showcase-grid.png)
+
+---
+
 ## 1. Spot Size → Optimal DPI & LightBurn Line Interval Formula
 
 Most muddy or over-burned laser portraits come from pushing 400–600 DPI on a laser whose real burn spot is 0.08–0.12 mm. Overlapping burn dots destroy midtones and eye catchlights.
