@@ -7,16 +7,17 @@ A practical, zero-fluff reference and tiny CLI calculator for **diode, CO₂, an
 ---
 
 
-## 0. Free Download: 17-Subject True 16-Bit 3D Depth Map & 1-Bit Jarvis Mega-Pack (v2.0)
+## 0. Free Download: 25-Subject True 16-Bit 3D Depth Map, 1-Bit Jarvis & 40mm STL Mega-Pack (v3.0)
 
-Download our watermark-free **[17-Subject Laser Test Mega-Pack (27 MB ZIP)](https://github.com/Aimark-dai/laser-engraving-dpi-guide/releases/tag/v2.0-17-free-laser-packs)** — includes **Eagle, Dragon, Rose, Samurai Kabuto, Sugar Skull, Viking Compass, Koi Yin-Yang, Grizzly Bear, Great Horned Owl, Celtic Tree, Lion Coin, Forest Wolf, Maine Coon Cat, Golden Retriever, Vintage Motorcycle, Mountain Cabin, and Wedding Portrait**.
+Download our watermark-free **[25-Subject Laser Test Mega-Pack v3.0 (65 MB Full ZIP · 29 MB Wave-3 8-Pack ZIP)](https://github.com/Aimark-dai/laser-engraving-dpi-guide/releases/tag/v3.0-25-free-laser-packs)** — now expanded from 17 to **25 Etsy & workshop bestseller subjects**, adding **American Flag & Bald Eagle Coin, Memorial Cross & Roses Slate, Whitetail Deer Buck Medallion, Nautical Compass & Anchor Coin, Firefighter Maltese Cross Coin, Coastal Lighthouse & Waves Slate, French Bulldog Pet Portrait, and Jumping Largemouth Bass Medallion** alongside our original 17 packs.
 
 Every subject includes:
-- **True 16-bit grayscale heightmap (`I;16`, 54,000–65,000+ levels)** for LightBurn 3D Slice / xTool F1 Ultra / Fiber / CO₂
-- **Pure 1-bit Jarvis dithered PNG (318 DPI embedded)** — Normal (Wood / White Tile / Leather) + Inverted (Black Slate / Anodized Aluminum / Glass)
-- Full subject index & starting settings: **[guides/free-17-laser-test-packs.md](guides/free-17-laser-test-packs.md)**
+- **True 16-bit grayscale heightmap (`I;16`, 52,000–65,400+ unique grey levels)** — zero 8-bit concentric banding for LightBurn 3D Slice / xTool F1 Ultra / Fiber / CO₂
+- **Pure 1-bit Jarvis dithered PNG (318 DPI embedded)** — Normal (Wood / White Tile / Leather) + Inverted (Black Slate / Anodized Aluminum / Glass) for LightBurn `Pass-Through`
+- **NEW in v3.0 (Packs #18–#25): Watertight 40mm binary STL relief mesh (`05-relief-40mm.stl`, 81,590 triangles)** ready for 3D preview, CNC, Thingiverse, and relief carving
+- Full 25-subject index & starting settings: **[guides/free-25-laser-test-packs.md](guides/free-25-laser-test-packs.md)** (previous 17-pack archive: [guides/free-17-laser-test-packs.md](guides/free-17-laser-test-packs.md))
 
-![PhotoToLaser 17 Free 16-Bit 3D Depth Maps and 1-Bit Laser Packs](assets/17-pack-showcase-grid.png)
+![PhotoToLaser 25 Free 16-Bit 3D Depth Maps, 1-Bit Jarvis and 40mm STL Packs](assets/25-pack-showcase-grid.png)
 
 ---
 
