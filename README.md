@@ -7,17 +7,19 @@ A practical, zero-fluff reference and tiny CLI calculator for **diode, CO₂, an
 ---
 
 
-## 0. Free Download: 25-Subject True 16-Bit 3D Depth Map, 1-Bit Jarvis & 40mm STL Mega-Pack (v3.0)
+## 0. Free Download: 33-Subject True 16-Bit 3D Depth Map, 1-Bit Jarvis & 40mm Round Coin STL Library (v4.0)
 
-Download our watermark-free **[25-Subject Laser Test Mega-Pack v3.0 (65 MB Full ZIP · 29 MB Wave-3 8-Pack ZIP)](https://github.com/Aimark-dai/laser-engraving-dpi-guide/releases/tag/v3.0-25-free-laser-packs)** — now expanded from 17 to **25 Etsy & workshop bestseller subjects**, adding **American Flag & Bald Eagle Coin, Memorial Cross & Roses Slate, Whitetail Deer Buck Medallion, Nautical Compass & Anchor Coin, Firefighter Maltese Cross Coin, Coastal Lighthouse & Waves Slate, French Bulldog Pet Portrait, and Jumping Largemouth Bass Medallion** alongside our original 17 packs.
+Download our watermark-free **[Wave-4 8-Coin 40mm 3D Relief Mega-Pack v4.0 (34.5 MB ZIP)](https://github.com/Aimark-dai/laser-engraving-dpi-guide/releases/tag/v4.0-33-free-laser-packs)** — expanding the free library from 25 to **33 tested laser subjects** with **8 brand-new 40mm round challenge coins (#26–#33)**: **Phoenix Rising, Spartan Helmet & Shield Warrior, Pirate Skull & Crossed Cutlasses, Sacred Geometry Flower of Life Mandala, Aztec Sun Stone Calendar, Knights Templar Cross & Shield, Howling Wolf & Crescent Moon Totem, and Sacred Lotus & Om Mandala**.
 
-Every subject includes:
-- **True 16-bit grayscale heightmap (`I;16`, 52,000–65,400+ unique grey levels)** — zero 8-bit concentric banding for LightBurn 3D Slice / xTool F1 Ultra / Fiber / CO₂
-- **Pure 1-bit Jarvis dithered PNG (318 DPI embedded)** — Normal (Wood / White Tile / Leather) + Inverted (Black Slate / Anodized Aluminum / Glass) for LightBurn `Pass-Through`
-- **NEW in v3.0 (Packs #18–#25): Watertight 40mm binary STL relief mesh (`05-relief-40mm.stl`, 81,590 triangles)** ready for 3D preview, CNC, Thingiverse, and relief carving
-- Full 25-subject index & starting settings: **[guides/free-25-laser-test-packs.md](guides/free-25-laser-test-packs.md)** (previous 17-pack archive: [guides/free-17-laser-test-packs.md](guides/free-17-laser-test-packs.md))
+Need packs #01–#25 as well? Grab the **[v3.0 25-Subject Archive (65 MB ZIP)](https://github.com/Aimark-dai/laser-engraving-dpi-guide/releases/tag/v3.0-25-free-laser-packs)**.
 
-![PhotoToLaser 25 Free 16-Bit 3D Depth Maps, 1-Bit Jarvis and 40mm STL Packs](assets/25-pack-showcase-grid.png)
+Every Wave-4 coin pack (#26–#33) includes:
+- **`depth16.png`** — True single-channel 16-bit grayscale heightmap (`I;16`, **62,000–65,100+ unique grey levels**, 318 DPI) — zero 8-bit concentric banding for LightBurn 3D Slice / xTool F1 Ultra / ComMarker B4 & B6 / Fiber / CO₂
+- **`dither1bit-wood.png` & `dither1bit-slate-inverted.png`** — Pure 1-bit Jarvis dithered PNGs (`mode=1`, 318 DPI embedded) for LightBurn `Pass-Through`
+- **`coin-40mm.stl`** — **Watertight 40mm round challenge coin binary STL** (3.0mm solid base + 1.8mm sculpted relief, 87,120 triangles, 4.35 MB) ready for brass/copper coin carving, CNC, and 3D preview
+- Full 33-subject index & brass coin starting settings: **[guides/free-33-laser-test-packs.md](guides/free-33-laser-test-packs.md)** (previous 25-pack index: [guides/free-25-laser-test-packs.md](guides/free-25-laser-test-packs.md))
+
+![PhotoToLaser v4.0 — 8 New 40mm 3D Relief Challenge Coins (#26–#33)](assets/wave4-8-coin-showcase-grid.png)
 
 ---
 
