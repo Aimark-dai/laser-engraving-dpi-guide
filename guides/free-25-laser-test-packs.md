@@ -2,9 +2,9 @@
 
 Free, watermark-free test library for **LightBurn**, **xTool Creative Space (XCS)**, **Fiber / MOPA**, **CO2**, and **Diode** laser engravers.
 
-### What's New in v3.0 (Packs #18–#25)
-- **8 brand-new US Etsy / maker bestseller subjects**: American Flag & Eagle Coin, Memorial Cross & Roses Slate, Whitetail Deer Buck Medallion, Nautical Compass & Anchor Coin, Firefighter Maltese Cross Coin, Coastal Lighthouse & Waves Slate, French Bulldog Pet Portrait, Jumping Largemouth Bass Medallion.
-- **Watertight 40mm Binary STL Relief Meshes (`05-relief-40mm.stl`)** included in every new Wave 3 pack (#18–#25) alongside true 16-bit heightmaps (`>= 50,000` unique grey levels) and 318 DPI Pass-Through 1-bit Jarvis PNGs (Wood + Inverted Slate).
+### What's New in v3.0 (Wave 3)
+- **US Etsy / maker bestseller subjects**: Memorial Cross & Roses Slate, Whitetail Deer Buck Medallion, Nautical Compass & Anchor Coin, Firefighter Maltese Cross Coin, Coastal Lighthouse & Waves Slate, French Bulldog Pet Portrait, Jumping Largemouth Bass Medallion.
+- **Watertight 40mm Binary STL Relief Meshes (`05-relief-40mm.stl`)** included in every new Wave 3 pack alongside true 16-bit heightmaps (`>= 50,000` unique grey levels) and 318 DPI Pass-Through 1-bit Jarvis PNGs (Wood + Inverted Slate).
 
 ## All 25 Included Subjects
 
@@ -27,7 +27,6 @@ Free, watermark-free test library for **LightBurn**, **xTool Creative Space (XCS
 | 15 | **Great Horned Owl Medallion** (`packs/15-horned-owl-medallion`) | 3D Relief Art | `58,737` levels (`I;16`) | 16-bit + 1-bit | [Open Preset](https://www.phototolaser.com/tools/lightburn-3d-depth-map?utm_source=github&utm_medium=release_pack&utm_campaign=free_17pack_2026) |
 | 16 | **Golden Retriever Pet Portrait** (`packs/16-golden-retriever-portrait`) | 2D Pet Portrait | `65,419` levels (`I;16`) | 16-bit + 1-bit | [Open Preset](https://www.phototolaser.com/tools/pet-portrait-laser-engraving?utm_source=github&utm_medium=release_pack&utm_campaign=free_17pack_2026) |
 | 17 | **Celtic Tree of Life Coin** (`packs/17-celtic-tree-coin`) | 3D Relief Coin | `57,288` levels (`I;16`) | 16-bit + 1-bit | [Open Preset](https://www.phototolaser.com/tools/xtool-f1-ultra-3d-relief?utm_source=github&utm_medium=release_pack&utm_campaign=free_17pack_2026) |
-| 18 | **American Flag & Bald Eagle Coin** (`packs/18-american-flag-eagle-coin`) | 3D Relief Coin | `62,389` levels (`I;16`) | `4,079,584 B` (40mm STL) | [Open Preset](https://www.phototolaser.com/tools/xtool-f1-ultra-3d-relief?utm_source=github&utm_medium=release_pack&utm_campaign=free_25pack_2026) |
 | 19 | **Memorial Cross & Roses Bas-Relief** (`packs/19-cross-roses-memorial-slate`) | Memorial Slate | `52,334` levels (`I;16`) | `4,079,584 B` (40mm STL) | [Open Preset](https://www.phototolaser.com/tools/memorial-slate-engraving?utm_source=github&utm_medium=release_pack&utm_campaign=free_25pack_2026) |
 | 20 | **Whitetail Deer Buck Medallion** (`packs/20-whitetail-deer-buck-wood`) | Wood / 3D Relief | `64,997` levels (`I;16`) | `4,079,584 B` (40mm STL) | [Open Preset](https://www.phototolaser.com/tools/wood?utm_source=github&utm_medium=release_pack&utm_campaign=free_25pack_2026) |
 | 21 | **Nautical Compass & Anchor Coin** (`packs/21-nautical-compass-anchor-coin`) | 3D Relief Coin | `63,071` levels (`I;16`) | `4,079,584 B` (40mm STL) | [Open Preset](https://www.phototolaser.com/tools/lightburn-3d-depth-map?utm_source=github&utm_medium=release_pack&utm_campaign=free_25pack_2026) |
